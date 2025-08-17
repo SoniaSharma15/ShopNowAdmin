@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: all;
+}
+
+.gap-letter{
+  letter-spacing: 0.5rem;
+}
